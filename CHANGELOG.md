@@ -1,3 +1,6 @@
+# v0.7.0
+Classical-first: two-page OCR sample with at most two regions per page, recurring physical margin-block detection and reversible trailing-option cleanup, bidirectional word coverage, token edit-distance scoring, critical-token disagreement flags, physical table row fragments. Optional AI off by default, alternate model ID and download progress, first five disputed questions. Logical table cells, independent coordinate adapters, and full iterative correction remain pending. Browser execution not verified.
+
 # v0.6.0
 Experimental source-region anchors, geometry and OCR coverage-based candidate rescoring, independent engine-family agreement, targeted region OCR and optional quantized SmolLM2-135M advisory (first 12 disputes). Three diagnostic detail levels. Full table cell reconstruction, PDFium/MuPDF coordinate adapters and exhaustive iterative correction remain pending. Browser execution not yet verified.
 
