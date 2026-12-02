@@ -1,3 +1,6 @@
+# v0.6.0
+Experimental source-region anchors, geometry and OCR coverage-based candidate rescoring, independent engine-family agreement, targeted region OCR and optional quantized SmolLM2-135M advisory (first 12 disputes). Three diagnostic detail levels. Full table cell reconstruction, PDFium/MuPDF coordinate adapters and exhaustive iterative correction remain pending. Browser execution not yet verified.
+
 # v0.5.0
 Accuracy-first experiment: separate gutter detection from content exclusion; dedicated PDF.js worker candidate; MuPDF structured text adapter; optional sequential Tesseract visual evidence; conservative explicit ending-marker rescue pass; downweight known interleaving engines. OCR is evidence only, not automatic repair. Local LLM, full table reconstruction, robust candidate validation and compact/forensic modes pending. Browser regression not run.
 
