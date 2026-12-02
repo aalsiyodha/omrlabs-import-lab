@@ -1,3 +1,6 @@
+# v0.7.1
+Fix startup syntax corruption in edgeClean caused by replacement-string expansion. Add explicit startup error reporting. Full JS syntax check and synthetic trailing metadata cleanup test passed. Browser deployment not verified.
+
 # v0.7.0
 Classical-first: two-page OCR sample with at most two regions per page, recurring physical margin-block detection and reversible trailing-option cleanup, bidirectional word coverage, token edit-distance scoring, critical-token disagreement flags, physical table row fragments. Optional AI off by default, alternate model ID and download progress, first five disputed questions. Logical table cells, independent coordinate adapters, and full iterative correction remain pending. Browser execution not verified.
 
