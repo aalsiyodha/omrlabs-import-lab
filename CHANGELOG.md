@@ -1,3 +1,6 @@
+# v0.4.0
+Conservative whole-line margin removal, raw native baseline, PDFium WASM 2.15.1 experimental adapter, end-section marker detection, metadata flags and all-engine question-level comparison with number/negation disagreement flags. Table reconstruction still pending; no generative model. Browser validation pending.
+
 # v0.3.0
 Geometry-gated recurring margin filtering for native engines; conservative wrapper text preservation; inline boundary normalization; broader table review and source page references; shared passage count improvements; cross-engine question disagreement report; separate timing phases. Full table reconstruction and wrapper coordinate filtering remain pending. Browser regression pending.
 
