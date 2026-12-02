@@ -1,3 +1,6 @@
+# v0.5.0
+Accuracy-first experiment: separate gutter detection from content exclusion; dedicated PDF.js worker candidate; MuPDF structured text adapter; optional sequential Tesseract visual evidence; conservative explicit ending-marker rescue pass; downweight known interleaving engines. OCR is evidence only, not automatic repair. Local LLM, full table reconstruction, robust candidate validation and compact/forensic modes pending. Browser regression not run.
+
 # v0.4.0
 Conservative whole-line margin removal, raw native baseline, PDFium WASM 2.15.1 experimental adapter, end-section marker detection, metadata flags and all-engine question-level comparison with number/negation disagreement flags. Table reconstruction still pending; no generative model. Browser validation pending.
 
