@@ -1,3 +1,6 @@
+# v0.14.0
+Interactive full-page region selection with add/replace/remove/reset and native text recovery, approval invalidation, visual region erasure, optional expanded OCR, source-aware optional AI enabled by default, end-to-end timings, corrected-region and erasure export. Custom crops are session-local; reapproval required after reload. 20 synthetic tests passed; real browser execution pending. Specialized vision models, full source-verified dataset, exact table reconstruction, publisher rule learning, PDFTract, round-trip glyph rendering and global optimization still pending.
+
 ## v0.13.0 post-review fixes
 Reject stale approvals, reapprove changed passage, preserve review state on file switching, guard unsaved edits, require external source confirmation when crops missing, isolate crop failures, restrict table audit to table candidates, compress source crops, reconstruct EdgeParse lines from chunks. 18 synthetic checks passed.
 
