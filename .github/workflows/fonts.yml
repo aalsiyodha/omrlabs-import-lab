@@ -15,15 +15,19 @@ concurrency:
 jobs:
   fonts:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Fetch source font repository sparsely
         run: |
-          git clone --depth=1 --filter=blob:none --no-checkout https://github.com/google/fonts.git google-fonts-source
+          git clone --filter=blob:none --no-checkout https://github.com/google/fonts.git google-fonts-source
           git -C google-fonts-source sparse-checkout init --cone
           python -c "import json; print('\\n'.join(d+'/'+s for _,s in json.load(open('fonts-catalog.json')) for d in ['ofl','apache','ufl']))" | git -C google-fonts-source sparse-checkout set --stdin
           git -C google-fonts-source checkout
+      - name: Install licensed distribution fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-dejavu-core fonts-liberation2 fonts-croscore
       - name: Copy font binaries and licenses and hash manifest
         run: python scripts/build-fonts.py
       - name: Publish registry to separate branch

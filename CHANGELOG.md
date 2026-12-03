@@ -1,3 +1,6 @@
+# v0.16.5
+Historical licensed font snapshots, distribution static fonts, variable-font instances, raster outline IoU and advance metrics, reference ranking. Shape evidence is advisory; no actual PDF glyph identity verification yet. Build and browser execution pending.
+
 # v0.16.4
 GitHub-hosted licensed font registry build, lazy family matching and SHA-256 checks, embedded cmap outline comparison and HarfBuzz shaping samples. Exact PDF glyph identity remains unverified. Proprietary fonts remain local uploads.
 
