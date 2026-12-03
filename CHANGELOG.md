@@ -1,3 +1,6 @@
+# v0.15.3
+PDFTract raw response sample, low coverage quarantine and MuPDF rewrite retry; GPU probes and experimental CPU path; table-only boundary candidate and exclusive cell ownership, cross-region candidates; token OCR and metadata/passage audits; approximate raster round-trip; persisted correction evidence, reference export and AI rerun. Device inference and independent full references remain unverified.
+
 # v0.15.2
 Verified upstream binding API extract_vector_text and pinned revision, native spans/blocks/tables adapter, independent engine family and geometry, GitHub Actions Rust WASM build with upstream fixture smoke test and SHA-256 artifact manifest. Actual CI result and device test pending.
 
