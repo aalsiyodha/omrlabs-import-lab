@@ -1,3 +1,6 @@
+# v0.16.1
+Actual PDFFR browser API adapter (OCR disabled), PDF.js tagged structure traversal and local tagged/geometry cascade, Fontkit/HarfBuzz embedded-font shaping probe and conservative independently supplied trusted-outline comparison, PDFTract empty-block adapter fallback. External browser execution unverified. Ginexys package and Rust decoder not integrated; no claims of full SeenRead parity.
+
 # v0.16.0
 Parallel geometry-first classical pipeline, PDFium character boxes with PDF.js/MuPDF fallback, bounded Otsu gaps, density corridor bands, spatial metadata hashing, exact source-ID ledger, passage ranges, structural invariants, raster coverage probe, vector/raster lattice and stream table candidates attached to draft, side-by-side comparison. AI lock preserved. Full Breuel, glyph-outline matching, struct tree, Viterbi/CSP and external libraries not integrated yet. Synthetic tests only.
 
