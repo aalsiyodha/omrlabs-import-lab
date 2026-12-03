@@ -1,3 +1,6 @@
+# v0.16.0
+Parallel geometry-first classical pipeline, PDFium character boxes with PDF.js/MuPDF fallback, bounded Otsu gaps, density corridor bands, spatial metadata hashing, exact source-ID ledger, passage ranges, structural invariants, raster coverage probe, vector/raster lattice and stream table candidates attached to draft, side-by-side comparison. AI lock preserved. Full Breuel, glyph-outline matching, struct tree, Viterbi/CSP and external libraries not integrated yet. Synthetic tests only.
+
 # v0.15.4
 Release-level AI lock: SmolLM2, SmolDocling, Table Transformer and GPU/CPU paths disabled, implementations retained. Classical engines and OCR unchanged. No other planned v0.15.4 reconstruction upgrades included.
 
