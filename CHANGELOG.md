@@ -1,3 +1,6 @@
+# v0.16.3
+Selectable fast, adaptive and research modes; cleaned primary region ownership, anchor-bounded table candidates, empty-rail pruning, keyed row continuation, compact LLM export, safer font traversal and .notdef outline exclusion. Research default for ongoing tests. PDFFR bundling and PDFTract Rust repairs remain outstanding; no browser validation yet.
+
 # v0.16.2
 Primary native Adaptive Columns with recurring spatial-row removal and structural fallback, legacy fusion retained separately, run-first geometry, passage association checks and precise table cue, logical cross-region table candidates, PDFFR dependency/worker pin, MuPDF font stream access probe, three-architecture comparison. Runtime external APIs and extraction accuracy unverified; Rust PDFTract decoder and actual glyph ID resolution pending.
 
