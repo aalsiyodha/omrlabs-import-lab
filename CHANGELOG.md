@@ -1,3 +1,6 @@
+# v0.12.0
+Native EdgeParse chunk-value adapter, PDFium word clustering, connected ledger-derived region boxes, combined-region coverage, strict table cues, experimental multiline aligned cells, reference table scoring, structural join and unresolved audits, review reasons, three fusion comparisons with split-reference calibration. Baseline remains final; experimental reliability not promoted. Fifteen synthetic checks passed. Full reference expansion, verified table-cell reconstruction, exact fragment ownership, passage reconstruction, persistent profiles and PDFTract remain pending. Browser validation pending.
+
 # v0.11.0
 Isolated visual PDF.js worker, EdgeParse schema probe and alternate key traversal, structural marker accounting, reference validation, independent PDFium character and MuPDF line geometry probes, candidate contribution audit. Twelve synthetic tests passed; external adapter/worker execution needs real browser test. PDFTract, validated persistent profiles, full fragment-level optimization and exact logical table validation remain pending.
 
