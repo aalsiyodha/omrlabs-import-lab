@@ -1,3 +1,6 @@
+# v0.16.2
+Primary native Adaptive Columns with recurring spatial-row removal and structural fallback, legacy fusion retained separately, run-first geometry, passage association checks and precise table cue, logical cross-region table candidates, PDFFR dependency/worker pin, MuPDF font stream access probe, three-architecture comparison. Runtime external APIs and extraction accuracy unverified; Rust PDFTract decoder and actual glyph ID resolution pending.
+
 # v0.16.1
 Actual PDFFR browser API adapter (OCR disabled), PDF.js tagged structure traversal and local tagged/geometry cascade, Fontkit/HarfBuzz embedded-font shaping probe and conservative independently supplied trusted-outline comparison, PDFTract empty-block adapter fallback. External browser execution unverified. Ginexys package and Rust decoder not integrated; no claims of full SeenRead parity.
 
