@@ -1,3 +1,6 @@
+# v0.16.6
+Production/Fast default, optional eager crops, leading header merge with fragment conservation, conservative wrapped-cell normalization, gated structured option synchronization, suspicious Unicode region detection and targeted advisory OCR in Adaptive. Registry remains research-only. No measured browser speed or table accuracy yet.
+
 # v0.16.5
 Historical licensed font snapshots, distribution static fonts, variable-font instances, raster outline IoU and advance metrics, reference ranking. Shape evidence is advisory; no actual PDF glyph identity verification yet. Build and browser execution pending.
 
