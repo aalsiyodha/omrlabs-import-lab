@@ -1,3 +1,6 @@
+# v0.15.1
+SmolDocling v4.3.0 WebGPU q4 targeted visual inference, raw DocTags and block diagnostics. PDFTract local package adapter probe and reproducible build recipe requiring reviewed upstream SHA; binary and real API schema not verified or bundled. 25 synthetic tests passed. Browser inference pending.
+
 # v0.15.0
 Hash-matched multi-reference upload and per-file expected counts, corrected partial reference and OCR budget diagnostics, three public ONNX text model fallback attempts, progress and inference timing, experimental Table Transformer detection and native text cell mapping, residual classification, passage alternatives, selected-region OCR, one-click candidate application. 23 synthetic checks. Real-browser AI inference not verified. PDFTract published browser binary unavailable; SmolDocling, independently verified full references, global optimisation and persistent region learning remain pending.
 
