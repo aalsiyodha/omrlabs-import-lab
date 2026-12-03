@@ -1,3 +1,6 @@
+# v0.10.0
+Independent region parsing, final token-accounting audit, passage cross-engine audit, alignment-based borderless cell candidates, optional SHA-256-bound user-verified reference evaluation (exact stems/options, CER/WER, passage text), separate visual evidence download, restored 5-question AI cap. All ten startup synthetic checks passed. PDFTract, independent PDFium/MuPDF coordinates, exact fragment ownership, validated persistent publisher profiles and logical table gold metrics still pending. Real PDF/browser verification pending.
+
 # v0.9.0
 EdgeParse pinned browser adapter, ruled-grid candidate cells from PDF.js vector operators, original source-region PNG crops (maximum 10), advisory page-order beam search. Synthetic adapter and grid tests passed; external WASM and real browser render not verified. PDFTract published browser binary, PDFium geometry, borderless table cells and full fragment constraint optimisation pending.
 
