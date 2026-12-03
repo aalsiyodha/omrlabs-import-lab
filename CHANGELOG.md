@@ -1,3 +1,6 @@
+# v0.11.0
+Isolated visual PDF.js worker, EdgeParse schema probe and alternate key traversal, structural marker accounting, reference validation, independent PDFium character and MuPDF line geometry probes, candidate contribution audit. Twelve synthetic tests passed; external adapter/worker execution needs real browser test. PDFTract, validated persistent profiles, full fragment-level optimization and exact logical table validation remain pending.
+
 # v0.10.0
 Independent region parsing, final token-accounting audit, passage cross-engine audit, alignment-based borderless cell candidates, optional SHA-256-bound user-verified reference evaluation (exact stems/options, CER/WER, passage text), separate visual evidence download, restored 5-question AI cap. All ten startup synthetic checks passed. PDFTract, independent PDFium/MuPDF coordinates, exact fragment ownership, validated persistent publisher profiles and logical table gold metrics still pending. Real PDF/browser verification pending.
 
