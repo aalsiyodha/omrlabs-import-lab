@@ -1,0 +1,186 @@
+[
+  [
+    "Lora",
+    "lora"
+  ],
+  [
+    "Noto Sans",
+    "notosans"
+  ],
+  [
+    "Noto Serif",
+    "notoserif"
+  ],
+  [
+    "Noto Sans Mono",
+    "notosansmono"
+  ],
+  [
+    "Noto Sans Devanagari",
+    "notosansdevanagari"
+  ],
+  [
+    "Noto Serif Devanagari",
+    "notoserifdevanagari"
+  ],
+  [
+    "Noto Sans Bengali",
+    "notosansbengali"
+  ],
+  [
+    "Noto Sans Tamil",
+    "notosanstamil"
+  ],
+  [
+    "Noto Sans Telugu",
+    "notosanstelugu"
+  ],
+  [
+    "Noto Sans Gujarati",
+    "notosansgujarati"
+  ],
+  [
+    "Noto Sans Gurmukhi",
+    "notosansgurmukhi"
+  ],
+  [
+    "Noto Sans Arabic",
+    "notosansarabic"
+  ],
+  [
+    "Noto Nastaliq Urdu",
+    "notonastaliqurdu"
+  ],
+  [
+    "Noto Sans Math",
+    "notosansmath"
+  ],
+  [
+    "STIX Two Math",
+    "stixtwomath"
+  ],
+  [
+    "STIX Two Text",
+    "stixtwotext"
+  ],
+  [
+    "Carlito",
+    "carlito"
+  ],
+  [
+    "Caladea",
+    "caladea"
+  ],
+  [
+    "Arimo",
+    "arimo"
+  ],
+  [
+    "Tinos",
+    "tinos"
+  ],
+  [
+    "Cousine",
+    "cousine"
+  ],
+  [
+    "Roboto",
+    "roboto"
+  ],
+  [
+    "Open Sans",
+    "opensans"
+  ],
+  [
+    "Inter",
+    "inter"
+  ],
+  [
+    "Source Serif 4",
+    "sourceserif4"
+  ],
+  [
+    "Source Sans 3",
+    "sourcesans3"
+  ],
+  [
+    "Libre Baskerville",
+    "librebaskerville"
+  ],
+  [
+    "Libre Caslon Text",
+    "librecaslontext"
+  ],
+  [
+    "EB Garamond",
+    "ebgaramond"
+  ],
+  [
+    "Crimson Text",
+    "crimsontext"
+  ],
+  [
+    "Merriweather",
+    "merriweather"
+  ],
+  [
+    "PT Serif",
+    "ptserif"
+  ],
+  [
+    "PT Sans",
+    "ptsans"
+  ],
+  [
+    "Ubuntu",
+    "ubuntu"
+  ],
+  [
+    "DejaVu Sans",
+    "dejavusans"
+  ],
+  [
+    "Montserrat",
+    "montserrat"
+  ],
+  [
+    "Poppins",
+    "poppins"
+  ],
+  [
+    "Fira Sans",
+    "firasans"
+  ],
+  [
+    "Fira Mono",
+    "firamono"
+  ],
+  [
+    "JetBrains Mono",
+    "jetbrainsmono"
+  ],
+  [
+    "Noto Sans Symbols",
+    "notosanssymbols"
+  ],
+  [
+    "Noto Sans Symbols 2",
+    "notosanssymbols2"
+  ],
+  [
+    "Noto Sans Thai",
+    "notosansthai"
+  ],
+  [
+    "Noto Sans Malayalam",
+    "notosansmalayalam"
+  ],
+  [
+    "Noto Sans Kannada",
+    "notosanskannada"
+  ],
+  [
+    "Noto Sans Oriya",
+    "notosansoriya"
+  ]
+]

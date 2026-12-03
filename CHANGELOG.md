@@ -1,3 +1,6 @@
+# v0.16.4
+GitHub-hosted licensed font registry build, lazy family matching and SHA-256 checks, embedded cmap outline comparison and HarfBuzz shaping samples. Exact PDF glyph identity remains unverified. Proprietary fonts remain local uploads.
+
 # v0.16.3
 Selectable fast, adaptive and research modes; cleaned primary region ownership, anchor-bounded table candidates, empty-rail pruning, keyed row continuation, compact LLM export, safer font traversal and .notdef outline exclusion. Research default for ongoing tests. PDFFR bundling and PDFTract Rust repairs remain outstanding; no browser validation yet.
 

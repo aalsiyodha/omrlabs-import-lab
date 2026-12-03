@@ -1,0 +1,37 @@
+name: Build trusted font registry
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'fonts-catalog.json'
+      - 'scripts/build-fonts.py'
+      - '.github/workflows/fonts.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: trusted-font-registry
+  cancel-in-progress: false
+jobs:
+  fonts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch source font repository sparsely
+        run: |
+          git clone --depth=1 --filter=blob:none --no-checkout https://github.com/google/fonts.git google-fonts-source
+          git -C google-fonts-source sparse-checkout init --cone
+          python -c "import json; print('\\n'.join(d+'/'+s for _,s in json.load(open('fonts-catalog.json')) for d in ['ofl','apache','ufl']))" | git -C google-fonts-source sparse-checkout set --stdin
+          git -C google-fonts-source checkout
+      - name: Copy font binaries and licenses and hash manifest
+        run: python scripts/build-fonts.py
+      - name: Publish registry to separate branch
+        run: |
+          cd vendor/fonts
+          git init -b fonts-dist
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "Build licensed trusted font registry"
+          git push --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:fonts-dist
