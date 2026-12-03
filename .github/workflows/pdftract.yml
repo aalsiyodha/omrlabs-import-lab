@@ -1,0 +1,41 @@
+name: Build PDFTract WASM
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/pdftract.yml'
+      - 'scripts/build-pdftract.sh'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pdftract-wasm-build
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Rust and binding generator
+        run: |
+          rustup update stable
+          rustup default stable
+          rustup target add wasm32-unknown-unknown
+          cargo install wasm-bindgen-cli --version 0.2.122 --locked
+      - name: Build and smoke-test pinned upstream
+        env:
+          PDFTRACT_REV: f34fc6ca2f996075206a2a44316d384761db6ccb
+        run: bash scripts/build-pdftract.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pdftract-wasm
+          path: vendor/pdftract/
+      - name: Publish verified binary branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f vendor/pdftract
+          git commit -m "Build verified PDFTract WASM f34fc6ca2f996075206a2a44316d384761db6ccb"
+          git subtree split --prefix=vendor/pdftract -b pdftract-publish
+          git push --force origin pdftract-publish:pdftract-wasm-dist

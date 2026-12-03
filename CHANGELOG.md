@@ -1,3 +1,6 @@
+# v0.15.2
+Verified upstream binding API extract_vector_text and pinned revision, native spans/blocks/tables adapter, independent engine family and geometry, GitHub Actions Rust WASM build with upstream fixture smoke test and SHA-256 artifact manifest. Actual CI result and device test pending.
+
 # v0.15.1
 SmolDocling v4.3.0 WebGPU q4 targeted visual inference, raw DocTags and block diagnostics. PDFTract local package adapter probe and reproducible build recipe requiring reviewed upstream SHA; binary and real API schema not verified or bundled. 25 synthetic tests passed. Browser inference pending.
 
