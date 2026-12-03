@@ -1,3 +1,6 @@
+# v0.16.7
+Adaptive default; vector/raster/keyed/unkeyed table candidates; exact margin fallback; guarded colophon and metadata decisions; CID mapping audit; isolated PDFFR iframe experiment; conservative spacing; synthetic fixture generator. Raw CFF only detected, not decoded; Rust parser/decoder repair outstanding. Browser regression pending.
+
 # v0.16.6
 Production/Fast default, optional eager crops, leading header merge with fragment conservation, conservative wrapped-cell normalization, gated structured option synchronization, suspicious Unicode region detection and targeted advisory OCR in Adaptive. Registry remains research-only. No measured browser speed or table accuracy yet.
 
