@@ -1,3 +1,6 @@
+## v0.13.0 post-review fixes
+Reject stale approvals, reapprove changed passage, preserve review state on file switching, guard unsaved edits, require external source confirmation when crops missing, isolate crop failures, restrict table audit to table candidates, compress source crops, reconstruct EdgeParse lines from chunks. 18 synthetic checks passed.
+
 # v0.13.0
 Admin review with editable stems/options/passages, per-question original crops, token difference summaries, local review persistence, mandatory approval gate, image-backed draft export, review effort metrics, candidate fragment graph, synthetic error injection, unresolved block grouping, expanded optional local AI advisory budget. 17 startup tests passed. Browser execution not verified. OCR remains capped at two pages. Full source visual erasure/round trip, specialised vision models, direct region manipulation, complete reference and table validation, PDFTract, publisher-rule learning and global optimisation remain pending.
 
