@@ -1,3 +1,6 @@
+# v0.13.0
+Admin review with editable stems/options/passages, per-question original crops, token difference summaries, local review persistence, mandatory approval gate, image-backed draft export, review effort metrics, candidate fragment graph, synthetic error injection, unresolved block grouping, expanded optional local AI advisory budget. 17 startup tests passed. Browser execution not verified. OCR remains capped at two pages. Full source visual erasure/round trip, specialised vision models, direct region manipulation, complete reference and table validation, PDFTract, publisher-rule learning and global optimisation remain pending.
+
 # v0.12.0
 Native EdgeParse chunk-value adapter, PDFium word clustering, connected ledger-derived region boxes, combined-region coverage, strict table cues, experimental multiline aligned cells, reference table scoring, structural join and unresolved audits, review reasons, three fusion comparisons with split-reference calibration. Baseline remains final; experimental reliability not promoted. Fifteen synthetic checks passed. Full reference expansion, verified table-cell reconstruction, exact fragment ownership, passage reconstruction, persistent profiles and PDFTract remain pending. Browser validation pending.
 
