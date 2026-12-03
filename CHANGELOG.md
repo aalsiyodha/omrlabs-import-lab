@@ -1,3 +1,6 @@
+# v0.8.0
+Active geometry and OCR wiring restored. Hard OCR cap, runtime self-tests, feature audit, recursive XY-cut, Docstrum-inspired row clustering, experimental question-anchor reconstruction, source ledger, row evidence, recurring metadata cleanup, bidirectional and sequence coverage, critical token conflict. UI refresh. External EdgeParse/PDFTract, independent PDFium coordinates, vector table cells, source crops and global optimisation remain pending. Browser validation pending.
+
 # v0.7.1
 Fix startup syntax corruption in edgeClean caused by replacement-string expansion. Add explicit startup error reporting. Full JS syntax check and synthetic trailing metadata cleanup test passed. Browser deployment not verified.
 
