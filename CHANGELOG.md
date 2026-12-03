@@ -1,3 +1,6 @@
+# v0.15.0
+Hash-matched multi-reference upload and per-file expected counts, corrected partial reference and OCR budget diagnostics, three public ONNX text model fallback attempts, progress and inference timing, experimental Table Transformer detection and native text cell mapping, residual classification, passage alternatives, selected-region OCR, one-click candidate application. 23 synthetic checks. Real-browser AI inference not verified. PDFTract published browser binary unavailable; SmolDocling, independently verified full references, global optimisation and persistent region learning remain pending.
+
 # v0.14.0
 Interactive full-page region selection with add/replace/remove/reset and native text recovery, approval invalidation, visual region erasure, optional expanded OCR, source-aware optional AI enabled by default, end-to-end timings, corrected-region and erasure export. Custom crops are session-local; reapproval required after reload. 20 synthetic tests passed; real browser execution pending. Specialized vision models, full source-verified dataset, exact table reconstruction, publisher rule learning, PDFTract, round-trip glyph rendering and global optimization still pending.
 
