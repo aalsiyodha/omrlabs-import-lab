@@ -1,3 +1,6 @@
+# v0.9.0
+EdgeParse pinned browser adapter, ruled-grid candidate cells from PDF.js vector operators, original source-region PNG crops (maximum 10), advisory page-order beam search. Synthetic adapter and grid tests passed; external WASM and real browser render not verified. PDFTract published browser binary, PDFium geometry, borderless table cells and full fragment constraint optimisation pending.
+
 # v0.8.0
 Active geometry and OCR wiring restored. Hard OCR cap, runtime self-tests, feature audit, recursive XY-cut, Docstrum-inspired row clustering, experimental question-anchor reconstruction, source ledger, row evidence, recurring metadata cleanup, bidirectional and sequence coverage, critical token conflict. UI refresh. External EdgeParse/PDFTract, independent PDFium coordinates, vector table cells, source crops and global optimisation remain pending. Browser validation pending.
 
