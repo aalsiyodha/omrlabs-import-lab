@@ -1,3 +1,6 @@
+# v0.15.4
+Release-level AI lock: SmolLM2, SmolDocling, Table Transformer and GPU/CPU paths disabled, implementations retained. Classical engines and OCR unchanged. No other planned v0.15.4 reconstruction upgrades included.
+
 # v0.15.3
 PDFTract raw response sample, low coverage quarantine and MuPDF rewrite retry; GPU probes and experimental CPU path; table-only boundary candidate and exclusive cell ownership, cross-region candidates; token OCR and metadata/passage audits; approximate raster round-trip; persisted correction evidence, reference export and AI rerun. Device inference and independent full references remain unverified.
 
